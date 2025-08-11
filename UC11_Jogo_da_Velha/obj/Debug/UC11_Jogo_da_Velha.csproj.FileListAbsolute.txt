@@ -1,0 +1,10 @@
+C:\Users\gabriel.jfaugusto\source\repos\UC11_Jogo_da_Velha\UC11_Jogo_da_Velha\bin\Debug\UC11_Jogo_da_Velha.exe.config
+C:\Users\gabriel.jfaugusto\source\repos\UC11_Jogo_da_Velha\UC11_Jogo_da_Velha\bin\Debug\UC11_Jogo_da_Velha.exe
+C:\Users\gabriel.jfaugusto\source\repos\UC11_Jogo_da_Velha\UC11_Jogo_da_Velha\bin\Debug\UC11_Jogo_da_Velha.pdb
+C:\Users\gabriel.jfaugusto\source\repos\UC11_Jogo_da_Velha\UC11_Jogo_da_Velha\obj\Debug\UC11_Jogo_da_Velha.csproj.AssemblyReference.cache
+C:\Users\gabriel.jfaugusto\source\repos\UC11_Jogo_da_Velha\UC11_Jogo_da_Velha\obj\Debug\UC11_Jogo_da_Velha.Form1.resources
+C:\Users\gabriel.jfaugusto\source\repos\UC11_Jogo_da_Velha\UC11_Jogo_da_Velha\obj\Debug\UC11_Jogo_da_Velha.Properties.Resources.resources
+C:\Users\gabriel.jfaugusto\source\repos\UC11_Jogo_da_Velha\UC11_Jogo_da_Velha\obj\Debug\UC11_Jogo_da_Velha.csproj.GenerateResource.cache
+C:\Users\gabriel.jfaugusto\source\repos\UC11_Jogo_da_Velha\UC11_Jogo_da_Velha\obj\Debug\UC11_Jogo_da_Velha.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.jfaugusto\source\repos\UC11_Jogo_da_Velha\UC11_Jogo_da_Velha\obj\Debug\UC11_Jogo_da_Velha.exe
+C:\Users\gabriel.jfaugusto\source\repos\UC11_Jogo_da_Velha\UC11_Jogo_da_Velha\obj\Debug\UC11_Jogo_da_Velha.pdb
